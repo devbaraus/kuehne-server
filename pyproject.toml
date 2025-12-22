@@ -1,0 +1,43 @@
+[project]
+name = "kuehne-nagel"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Bruno de Araújo Alves",email = "me@baraus.dev"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "python-dotenv (>=1.2.1,<2.0.0)",
+    "psycopg[binary] (>=3.3.2,<4.0.0)",
+    "django (>=6.0,<7.0)",
+    "djangorestframework (>=3.16.1,<4.0.0)",
+    "markdown (>=3.10,<4.0)",
+    "django-filter (>=25.2,<26.0)",
+    "django-scalar (>=0.2.0,<0.3.0)",
+    "drf-spectacular (>=0.29.0,<0.30.0)",
+    "django-cors-headers (>=4.9.0,<5.0.0)",
+    "django-soft-delete (>=1.0.22,<2.0.0)",
+    "djangorestframework-stubs (>=3.16.6,<4.0.0)",
+    "black (>=25.12.0,<26.0.0)",
+    "factory-boy (>=3.3.3,<4.0.0)",
+    "django-rest-knox (>=5.0.2,<6.0.0)",
+    "django-auditlog (>=3.4.1,<4.0.0)",
+    "whitenoise (>=6.11.0,<7.0.0)",
+    "gunicorn (>=23.0.0,<24.0.0)",
+]
+
+[tool.poetry]
+packages = [
+    {include = "core" },
+    {include = "shipping" },
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 88
+skip-string-normalization = true
+target-version = ["py310"]
